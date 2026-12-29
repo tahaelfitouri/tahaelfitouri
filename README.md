@@ -30,6 +30,16 @@ Building a strong engineering foundation through academic study, independent lea
 
 **High-Performance Computing** — Parallel programming, GPU architectures, profiling, and hardware-aware optimization.
 
+## Selected Projects
+
+### [InferForge](https://github.com/tahaelfitouri/InferForge) · v1.0.0
+
+A Python CLI tool that benchmarks llama.cpp GPU-layer offloading and recommends efficient NGL settings based on measured generation throughput.
+
+### [Sovereign-RAG](https://github.com/tahaelfitouri/sovereign-rag)
+
+A zero-copy, SIMD-accelerated vector retrieval engine built with asynchronous Rust.
+
 ## Education
 
 **Computer Science — Undergraduate Studies**
